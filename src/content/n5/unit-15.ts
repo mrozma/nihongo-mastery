@@ -1,0 +1,70 @@
+import type { Unit } from '../schema';
+
+const unit: Unit = {
+  id: 'n5-15',
+  level: 'N5',
+  index: 15,
+  title: '想做與邀約：〜たい・〜に行きます・〜ましょう／ませんか',
+  summary: '能說出自己想做的事與外出目的，並用「〜ませんか」邀請朋友、用「〜ましょう」回應，安排吃飯或出遊。',
+  vocab: [
+    { id: 'n5-15-v-resutoran', word: 'レストラン', reading: 'レストラン', meaning: '餐廳', pos: '名詞', example: { ja: '駅の前に新しいレストランがあります。', kana: 'えきのまえにあたらしいレストランがあります。', zh: '車站前有一間新餐廳。' } },
+    { id: 'n5-15-v-kissaten', word: '喫茶店', reading: 'きっさてん', meaning: '咖啡廳、咖啡館', pos: '名詞', example: { ja: '喫茶店でコーヒーを飲みませんか。', kana: 'きっさてんでコーヒーをのみませんか。', zh: '要不要去咖啡廳喝咖啡？' } },
+    { id: 'n5-15-v-issho-ni', word: '一緒に', reading: 'いっしょに', meaning: '一起', pos: '副詞', example: { ja: '一緒に昼ご飯を食べましょう。', kana: 'いっしょにひるごはんをたべましょう。', zh: '一起吃午餐吧。' } },
+    { id: 'n5-15-v-kondo', word: '今度', reading: 'こんど', meaning: '下次、這次', pos: '名詞', example: { ja: '今度、一緒に映画を見に行きませんか。', kana: 'こんど、いっしょにえいがをみにいきませんか。', zh: '下次要不要一起去看電影？' } },
+    { id: 'n5-15-v-menyuu', word: 'メニュー', reading: 'メニュー', meaning: '菜單', pos: '名詞', example: { ja: 'メニューを見せてください。', kana: 'メニューをみせてください。', zh: '請給我看菜單。' } },
+    { id: 'n5-15-v-niku', word: '肉', reading: 'にく', meaning: '肉', pos: '名詞', example: { ja: '私は肉が好きです。', kana: 'わたしはにくがすきです。', zh: '我喜歡吃肉。' } },
+    { id: 'n5-15-v-sakana', word: '魚', reading: 'さかな', meaning: '魚', pos: '名詞', example: { ja: '今日は魚が食べたいです。', kana: 'きょうはさかながたべたいです。', zh: '今天想吃魚。' } },
+    { id: 'n5-15-v-yasai', word: '野菜', reading: 'やさい', meaning: '蔬菜', pos: '名詞', example: { ja: '野菜を食べなければなりません。', kana: 'やさいをたべなければなりません。', zh: '一定要吃蔬菜。' } },
+    { id: 'n5-15-v-onaka', word: 'お腹', reading: 'おなか', meaning: '肚子', pos: '名詞', example: { ja: 'お腹が痛いです。', kana: 'おなかがいたいです。', zh: '肚子痛。' } },
+    { id: 'n5-15-v-suku', word: '空く', reading: 'すく', meaning: '（肚子）餓；空出來', pos: '動詞(五段)', example: { ja: 'お腹が空きました。', kana: 'おなかがすきました。', zh: '肚子餓了。' }, note: '「我餓了」要用過去形「お腹が空きました」，表示現在已經餓了。' },
+  ],
+  grammar: [
+    {
+      id: 'n5-15-g-tai-ni-iku',
+      pattern: '〜たいです；〜に行きます（目的）',
+      meaning: '想要……；去做……',
+      formation: 'ます形去ます＋たいです（否定：〜たくないです）；ます形去ます＋に＋行きます／来ます／帰ります',
+      explanation: '「〜たい」表示說話者自己想做的事，變化方式和い形容詞一樣（たくない、たかった）。想要的對象可用「が」或「を」。「ます形去ます＋に行きます」表示去某處的目的，也可以和「たい」合在一起：「食べに行きたいです」。',
+      examples: [
+        { ja: '日本へ行きたいです。', kana: 'にほんへいきたいです。', zh: '我想去日本。' },
+        { ja: '何が食べたいですか。', kana: 'なにがたべたいですか。', zh: '你想吃什麼？' },
+        { ja: '今日は何もしたくないです。', kana: 'きょうはなにもしたくないです。', zh: '今天什麼都不想做。' },
+        { ja: '喫茶店へコーヒーを飲みに行きます。', kana: 'きっさてんへコーヒーをのみにいきます。', zh: '去咖啡廳喝咖啡。' },
+        { ja: 'デパートへ買い物に行きました。', kana: 'デパートへかいものにいきました。', zh: '去百貨公司買東西了。' },
+      ],
+      pitfalls: '接ます形去ます：×行くたい、×食べるに行きます。「〜たいです」只用於自己（或問對方），不能直接說「×田中さんは行きたいです」。',
+    },
+    {
+      id: 'n5-15-g-mashou-masenka',
+      pattern: '〜ましょう／〜ませんか',
+      meaning: '……吧！／要不要（一起）……？',
+      formation: 'ます形去ます＋ましょう／ませんか',
+      explanation: '「〜ませんか」是禮貌地邀請對方，把決定權交給對方。「〜ましょう」用於提議一起做或答應邀請。接受邀請常說「いいですね。〜ましょう」，拒絕時日本人習慣委婉地說「すみません、ちょっと…」。',
+      examples: [
+        { ja: '一緒に昼ご飯を食べませんか。', kana: 'いっしょにひるごはんをたべませんか。', zh: '要不要一起吃午餐？' },
+        { ja: 'ええ、いいですね。食べましょう。', kana: 'ええ、いいですね。たべましょう。', zh: '好啊，一起吃吧。' },
+        { ja: '今度、映画を見に行きませんか。', kana: 'こんど、えいがをみにいきませんか。', zh: '下次要不要去看電影？' },
+        { ja: 'すみません、その日はちょっと…。', kana: 'すみません、そのひはちょっと…。', zh: '不好意思，那天有點不方便……' },
+        { ja: '少し休みましょう。', kana: 'すこしやすみましょう。', zh: '稍微休息一下吧。' },
+      ],
+      pitfalls: '「〜ませんか」形式是否定，但不是「你不……嗎？」，而是邀請。拒絕邀請時直接說「いいえ、行きません」很失禮。',
+    },
+  ],
+  exercises: [
+    { id: 'n5-15-x-1', type: 'cloze', grammarId: 'n5-15-g-tai-ni-iku', sentence: '私は日本へ行き＿＿です。', answers: ['たい'], zh: '我想去日本。' },
+    { id: 'n5-15-x-2', type: 'cloze', grammarId: 'n5-15-g-tai-ni-iku', sentence: 'デパートへ服を買い＿＿行きます。', answers: ['に'], zh: '去百貨公司買衣服。', explanation: '「ます形去ます＋に行く」表示去的目的。' },
+    { id: 'n5-15-x-3', type: 'choice', grammarId: 'n5-15-g-tai-ni-iku', prompt: '下列哪一句正確？', options: ['すしが食べたいです。', 'すしが食べるたいです。', 'すしが食べますたいです。'], answer: 0, explanation: '「たい」接在ます形去掉「ます」之後：食べます→食べたい。' },
+    { id: 'n5-15-x-4', type: 'reorder', grammarId: 'n5-15-g-tai-ni-iku', tokens: ['コーヒー', 'を', '飲み', 'に', '行きます'], zh: '去喝咖啡。' },
+    { id: 'n5-15-x-5', type: 'translate', grammarId: 'n5-15-g-tai-ni-iku', zh: '我想吃肉。', answers: ['肉が食べたいです', 'にくがたべたいです', '肉を食べたいです', 'にくをたべたいです', '私は肉が食べたいです', 'わたしはにくがたべたいです'] },
+    { id: 'n5-15-x-6', type: 'translate', grammarId: 'n5-15-g-tai-ni-iku', zh: '去圖書館借書。', answers: ['図書館へ本を借りに行きます', 'としょかんへほんをかりにいきます', '図書館に本を借りに行きます', 'としょかんにほんをかりにいきます'] },
+    { id: 'n5-15-x-7', type: 'cloze', grammarId: 'n5-15-g-tai-ni-iku', sentence: '今日は何もし＿＿ないです。', answers: ['たく'], zh: '今天什麼都不想做。', explanation: '「たい」的否定像い形容詞：たい→たくない。' },
+    { id: 'n5-15-x-8', type: 'cloze', grammarId: 'n5-15-g-mashou-masenka', sentence: '一緒に晩ご飯を食べ＿＿か。', answers: ['ません'], zh: '要不要一起吃晚餐？' },
+    { id: 'n5-15-x-9', type: 'choice', grammarId: 'n5-15-g-mashou-masenka', prompt: '「今度、一緒に映画を見ませんか。」的意思是？', options: ['你下次不看電影嗎？', '下次要不要一起看電影？', '下次不一起看電影。'], answer: 1, explanation: '「〜ませんか」雖然是否定形，但用來邀請對方。' },
+    { id: 'n5-15-x-10', type: 'cloze', grammarId: 'n5-15-g-mashou-masenka', sentence: 'ええ、いいですね。行き＿＿。', answers: ['ましょう'], zh: '好啊，去吧。' },
+    { id: 'n5-15-x-11', type: 'reorder', grammarId: 'n5-15-g-mashou-masenka', tokens: ['今度', '一緒に', 'レストラン', 'へ', '行きませんか'], zh: '下次要不要一起去餐廳？' },
+    { id: 'n5-15-x-12', type: 'translate', grammarId: 'n5-15-g-mashou-masenka', zh: '稍微休息一下吧。', answers: ['少し休みましょう', 'すこしやすみましょう', 'ちょっと休みましょう', 'ちょっとやすみましょう'] },
+    { id: 'n5-15-x-13', type: 'choice', grammarId: 'n5-15-g-mashou-masenka', prompt: '想委婉拒絕朋友的邀請時，最自然的說法是？', options: ['いいえ、行きません。', 'すみません、その日はちょっと…。', '行きたくないです。'], answer: 1, explanation: '日本人拒絕邀請時通常不直接說「不」，而是用「ちょっと…」委婉帶過。' },
+  ],
+};
+
+export default unit;

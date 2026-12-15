@@ -1,0 +1,72 @@
+import type { Unit } from '../schema';
+
+const unit: Unit = {
+  id: 'n5-08',
+  level: 'N5',
+  index: 8,
+  title: '教室指示：動詞て形；〜てください',
+  summary: '能分辨動詞的三種類別並變化成て形，用「〜てください」聽懂和說出教室裡的指示與請求。',
+  vocab: [
+    { id: 'n5-08-v-kaku', word: '書く', reading: 'かく', meaning: '寫', pos: '動詞(五段)', example: { ja: 'ここに名前を書いてください。', kana: 'ここになまえをかいてください。', zh: '請在這裡寫上名字。' } },
+    { id: 'n5-08-v-yomu', word: '読む', reading: 'よむ', meaning: '讀、閱讀', pos: '動詞(五段)', example: { ja: '毎日新聞を読みます。', kana: 'まいにちしんぶんをよみます。', zh: '每天看報紙。' }, note: '看書、看報紙用「読む」，不用「見る」。' },
+    { id: 'n5-08-v-matsu', word: '待つ', reading: 'まつ', meaning: '等', pos: '動詞(五段)', example: { ja: 'ちょっと待ってください。', kana: 'ちょっとまってください。', zh: '請稍等一下。' } },
+    { id: 'n5-08-v-suwaru', word: '座る', reading: 'すわる', meaning: '坐', pos: '動詞(五段)', example: { ja: 'どうぞ、いすに座ってください。', kana: 'どうぞ、いすにすわってください。', zh: '請坐在椅子上。' }, note: '以「る」結尾但是五段動詞：座って。' },
+    { id: 'n5-08-v-tatsu', word: '立つ', reading: 'たつ', meaning: '站、站起來', pos: '動詞(五段)', example: { ja: 'みなさん、立ってください。', kana: 'みなさん、たってください。', zh: '各位，請站起來。' } },
+    { id: 'n5-08-v-kiku', word: '聞く', reading: 'きく', meaning: '聽；問', pos: '動詞(五段)', example: { ja: '毎日日本の音楽を聞きます。', kana: 'まいにちにほんのおんがくをききます。', zh: '每天聽日本音樂。' } },
+    { id: 'n5-08-v-hanasu', word: '話す', reading: 'はなす', meaning: '說、講', pos: '動詞(五段)', example: { ja: '日本語で話してください。', kana: 'にほんごではなしてください。', zh: '請用日文說。' }, note: '這裡的「で」表示手段、工具（用～）。' },
+    { id: 'n5-08-v-akeru', word: '開ける', reading: 'あける', meaning: '打開', pos: '動詞(一段)', example: { ja: '窓を開けてください。', kana: 'まどをあけてください。', zh: '請打開窗戶。' } },
+    { id: 'n5-08-v-shimeru', word: '閉める', reading: 'しめる', meaning: '關上', pos: '動詞(一段)', example: { ja: 'ドアを閉めてください。', kana: 'ドアをしめてください。', zh: '請關門。' } },
+    { id: 'n5-08-v-miseru', word: '見せる', reading: 'みせる', meaning: '給～看、出示', pos: '動詞(一段)', example: { ja: 'ノートを見せてください。', kana: 'ノートをみせてください。', zh: '請給我看筆記本。' } },
+    { id: 'n5-08-v-mouichido', word: 'もう一度', reading: 'もういちど', meaning: '再一次', pos: '副詞', example: { ja: 'もう一度言ってください。', kana: 'もういちどいってください。', zh: '請再說一次。' } },
+    { id: 'n5-08-v-yukkuri', word: 'ゆっくり', reading: 'ゆっくり', meaning: '慢慢地', pos: '副詞', example: { ja: 'ゆっくり話してください。', kana: 'ゆっくりはなしてください。', zh: '請說慢一點。' } },
+  ],
+  grammar: [
+    {
+      id: 'n5-08-g-te-form',
+      pattern: '動詞分類與て形',
+      meaning: '動詞的連接形（て形）',
+      formation: '一段：〜る→〜て（食べて）；五段：う・つ・る→って、む・ぶ・ぬ→んで、く→いて、ぐ→いで、す→して；例外：行く→行って；不規則：する→して、来る→来て（きて）',
+      explanation: '動詞分三類：一段動詞（〜る，る前面多是い段或え段音，如「食べる」「見る」）、五段動詞（大部分其他動詞，如「書く」「待つ」）、不規則動詞（「する」「来る」）。一段動詞去掉「る」加「て」；五段動詞要依詞尾音變化。口訣：「う・つ・る→って；む・ぶ・ぬ→んで；く→いて；ぐ→いで；す→して」。',
+      examples: [
+        { ja: '書く → 書いて', kana: 'かく → かいて', zh: '寫（五段：く→いて）' },
+        { ja: '待つ → 待って', kana: 'まつ → まって', zh: '等（五段：つ→って）' },
+        { ja: '読む → 読んで', kana: 'よむ → よんで', zh: '讀（五段：む→んで）' },
+        { ja: '開ける → 開けて', kana: 'あける → あけて', zh: '打開（一段：る→て）' },
+        { ja: '行く → 行って', kana: 'いく → いって', zh: '去（例外：不是「行いて」）' },
+      ],
+      pitfalls: '「帰る」「座る」雖以る結尾卻屬五段：帰って、座って（不是「帰て」「座て」）。「行く」是例外：行って。「話す」→話して，不要寫成「話いて」。',
+    },
+    {
+      id: 'n5-08-g-te-kudasai',
+      pattern: '〜てください',
+      meaning: '請（做）～',
+      formation: '動詞て形＋ください',
+      explanation: '用來有禮貌地請求或指示對方做某事，教室裡老師最常用。加上「どうぞ」表示請對方不用客氣（どうぞ座ってください）。對長輩或上司直接用「〜てください」有點像命令，以後會學更委婉的說法。',
+      examples: [
+        { ja: 'ここに名前を書いてください。', kana: 'ここになまえをかいてください。', zh: '請在這裡寫上名字。' },
+        { ja: 'ちょっと待ってください。', kana: 'ちょっとまってください。', zh: '請稍等一下。' },
+        { ja: 'もう一度言ってください。', kana: 'もういちどいってください。', zh: '請再說一次。' },
+        { ja: 'ゆっくり話してください。', kana: 'ゆっくりはなしてください。', zh: '請說慢一點。' },
+      ],
+      pitfalls: '不能用字典形或ます形接「ください」：「書くください」「書きますください」都是錯的。中文「請坐」也不能直譯成「どうぞ座る」，要說「どうぞ座ってください」。',
+    },
+  ],
+  exercises: [
+    { id: 'n5-08-x-1', type: 'choice', grammarId: 'n5-08-g-te-form', prompt: '「待つ」的て形是？', options: ['待いて', '待って', '待んで', '待ちて'], answer: 1 },
+    { id: 'n5-08-x-2', type: 'choice', grammarId: 'n5-08-g-te-form', prompt: '「読む」的て形是？', options: ['読いて', '読って', '読んで', '読みて'], answer: 2, explanation: 'む・ぶ・ぬ結尾的五段動詞變成「んで」。' },
+    { id: 'n5-08-x-3', type: 'choice', grammarId: 'n5-08-g-te-form', prompt: '「行く」的て形是？', options: ['行いて', '行って', '行んで', '行きて'], answer: 1, explanation: '「行く」是例外，く結尾卻變成「って」。' },
+    { id: 'n5-08-x-4', type: 'choice', grammarId: 'n5-08-g-te-form', prompt: '下面哪一個是一段動詞？', options: ['帰る', '座る', '見せる', '書く'], answer: 2, explanation: '「見せる」的る前面是え段音「せ」，是一段動詞；「帰る」「座る」雖以る結尾，卻是五段動詞。' },
+    { id: 'n5-08-x-5', type: 'cloze', grammarId: 'n5-08-g-te-form', sentence: 'ゆっくり＿＿ください。（話す）', answers: ['話して', 'はなして'], zh: '請說慢一點。', explanation: 'す結尾的五段動詞變成「して」。' },
+    { id: 'n5-08-x-6', type: 'cloze', grammarId: 'n5-08-g-te-form', sentence: 'ドアを＿＿ください。（閉める）', answers: ['閉めて', 'しめて'], zh: '請關門。' },
+    { id: 'n5-08-x-7', type: 'cloze', grammarId: 'n5-08-g-te-form', sentence: '明日、九時に＿＿ください。（来る）', answers: ['来て', 'きて'], zh: '明天請九點來。', explanation: '「来る」是不規則動詞，て形是「来て（きて）」。' },
+    { id: 'n5-08-x-8', type: 'cloze', grammarId: 'n5-08-g-te-kudasai', sentence: 'ちょっと待って＿＿。', answers: ['ください'], zh: '請稍等一下。' },
+    { id: 'n5-08-x-9', type: 'choice', grammarId: 'n5-08-g-te-kudasai', prompt: '「請坐」的正確說法是？', options: ['どうぞ座るください。', 'どうぞ座ってください。', 'どうぞ座りますください。', 'どうぞ座てください。'], answer: 1 },
+    { id: 'n5-08-x-10', type: 'reorder', grammarId: 'n5-08-g-te-kudasai', tokens: ['ノート', 'を', '見せて', 'ください'], zh: '請給我看筆記本。' },
+    { id: 'n5-08-x-11', type: 'reorder', grammarId: 'n5-08-g-te-kudasai', tokens: ['日本語', 'で', '話して', 'ください'], zh: '請用日文說。' },
+    { id: 'n5-08-x-12', type: 'translate', grammarId: 'n5-08-g-te-kudasai', zh: '請打開窗戶。', answers: ['窓を開けてください', 'まどをあけてください'] },
+    { id: 'n5-08-x-13', type: 'translate', grammarId: 'n5-08-g-te-kudasai', zh: '請站起來。', answers: ['立ってください', 'たってください'] },
+    { id: 'n5-08-x-14', type: 'translate', grammarId: 'n5-08-g-te-kudasai', zh: '請讀這本書。', answers: ['この本を読んでください', 'このほんをよんでください'] },
+  ],
+};
+
+export default unit;

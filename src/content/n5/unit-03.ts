@@ -1,0 +1,70 @@
+import type { Unit } from '../schema';
+
+const unit: Unit = {
+  id: 'n5-03',
+  level: 'N5',
+  index: 3,
+  title: '房間裡有什麼：〜に〜があります／います',
+  summary: '能用「あります／います」說明某處有什麼東西或動物，並用「上・下・中・前・後ろ・となり」描述位置。',
+  vocab: [
+    { id: 'n5-03-v-heya', word: '部屋', reading: 'へや', meaning: '房間', pos: '名詞', example: { ja: '部屋に猫がいます。', kana: 'へやにねこがいます。', zh: '房間裡有貓。' } },
+    { id: 'n5-03-v-tsukue', word: '机', reading: 'つくえ', meaning: '書桌', pos: '名詞', example: { ja: '机の上に本があります。', kana: 'つくえのうえにほんがあります。', zh: '書桌上有書。' }, note: '日文「机」是書桌，不是中文的「機器」。' },
+    { id: 'n5-03-v-isu', word: 'いす', reading: 'いす', meaning: '椅子', pos: '名詞', example: { ja: 'いすの下にかばんがあります。', kana: 'いすのしたにかばんがあります。', zh: '椅子下面有包包。' } },
+    { id: 'n5-03-v-beddo', word: 'ベッド', reading: 'ベッド', meaning: '床', pos: '名詞', example: { ja: 'ベッドの上に犬がいます。', kana: 'ベッドのうえにいぬがいます。', zh: '床上有狗。' } },
+    { id: 'n5-03-v-inu', word: '犬', reading: 'いぬ', meaning: '狗', pos: '名詞', example: { ja: '私の家に犬がいます。', kana: 'わたしのいえにいぬがいます。', zh: '我家有狗。' } },
+    { id: 'n5-03-v-neko', word: '猫', reading: 'ねこ', meaning: '貓', pos: '名詞', example: { ja: '猫はいすの上にいます。', kana: 'ねこはいすのうえにいます。', zh: '貓在椅子上。' } },
+    { id: 'n5-03-v-ue', word: '上', reading: 'うえ', meaning: '上面', pos: '名詞（位置）', example: { ja: 'かばんは机の上にあります。', kana: 'かばんはつくえのうえにあります。', zh: '包包在書桌上。' } },
+    { id: 'n5-03-v-shita', word: '下', reading: 'した', meaning: '下面', pos: '名詞（位置）', example: { ja: '机の下に猫がいます。', kana: 'つくえのしたにねこがいます。', zh: '書桌下面有貓。' } },
+    { id: 'n5-03-v-naka', word: '中', reading: 'なか', meaning: '裡面', pos: '名詞（位置）', example: { ja: 'かばんの中にさいふがあります。', kana: 'かばんのなかにさいふがあります。', zh: '包包裡有錢包。' } },
+    { id: 'n5-03-v-mae', word: '前', reading: 'まえ', meaning: '前面', pos: '名詞（位置）', example: { ja: 'ドアの前に犬がいます。', kana: 'ドアのまえにいぬがいます。', zh: '門前面有狗。' } },
+    { id: 'n5-03-v-ushiro', word: '後ろ', reading: 'うしろ', meaning: '後面', pos: '名詞（位置）', example: { ja: '私の後ろに田中さんがいます。', kana: 'わたしのうしろにたなかさんがいます。', zh: '我後面是田中先生。' } },
+    { id: 'n5-03-v-tonari', word: 'となり', reading: 'となり', meaning: '隔壁、旁邊（並排）', pos: '名詞（位置）', example: { ja: 'ベッドのとなりに机があります。', kana: 'ベッドのとなりにつくえがあります。', zh: '床的旁邊有書桌。' }, note: '漢字寫作「隣」。「となり」多指同類東西並排（隔壁房間、鄰座）。' },
+  ],
+  grammar: [
+    {
+      id: 'n5-03-g-arimasu-imasu',
+      pattern: '〜に〜があります／います',
+      meaning: '（某處）有～',
+      formation: '場所＋に＋名詞＋が＋あります（無生命）／います（人・動物）',
+      explanation: '表示某個地方存在某物。「あります」用於東西、植物等不會自己動的；「います」用於人和動物。否定是「ありません／いません」。問「有什麼」說「何がありますか」，問「有誰」說「だれがいますか」。',
+      examples: [
+        { ja: '部屋にテレビがあります。', kana: 'へやにテレビがあります。', zh: '房間裡有電視。' },
+        { ja: '机の上に猫がいます。', kana: 'つくえのうえにねこがいます。', zh: '書桌上有貓。' },
+        { ja: 'かばんの中に何がありますか。', kana: 'かばんのなかになにがありますか。', zh: '包包裡有什麼？' },
+        { ja: '部屋に犬はいません。', kana: 'へやにいぬはいません。', zh: '房間裡沒有狗。' },
+      ],
+      pitfalls: '中文的「有」不分生物或物品，日文一定要分：「犬があります」是錯的，要說「犬がいます」。介紹「某處有什麼」時，存在的東西用「が」標示，不用「は」。',
+    },
+    {
+      id: 'n5-03-g-ichi',
+      pattern: '〜の上／下／中／前／後ろ／となり',
+      meaning: '～的上面／下面／裡面／前面／後面／旁邊',
+      formation: '名詞＋の＋位置詞＋に（＋あります／います）；東西＋は＋場所＋に＋あります／います',
+      explanation: '位置詞本身是名詞，要用「の」接在基準物後面，再加「に」表示地點：「机の上に」。想說「已知的某物在哪裡」時，把那個東西當主題：「猫はいすの下にいます」。比較：「〜に〜があります」是介紹某處有什麼；「〜は〜にあります」是說明某物在哪裡。',
+      examples: [
+        { ja: 'かばんは机の下にあります。', kana: 'かばんはつくえのしたにあります。', zh: '包包在書桌下面。' },
+        { ja: '田中さんは林さんの後ろにいます。', kana: 'たなかさんはりんさんのうしろにいます。', zh: '田中先生在林小姐後面。' },
+        { ja: 'ペンはかばんの中にあります。', kana: 'ペンはかばんのなかにあります。', zh: '筆在包包裡面。' },
+        { ja: '猫はベッドのとなりにいます。', kana: 'ねこはベッドのとなりにいます。', zh: '貓在床旁邊。' },
+      ],
+      pitfalls: '中文說「桌子上」，日文不能說「机上に」或「机に上」，一定是「机の上に」。中文「在桌子上」的「在」放前面，日文的「に」放在最後面。',
+    },
+  ],
+  exercises: [
+    { id: 'n5-03-x-1', type: 'cloze', grammarId: 'n5-03-g-arimasu-imasu', sentence: '部屋に猫が＿＿。', answers: ['います'], zh: '房間裡有貓。', explanation: '貓是動物，用「います」。' },
+    { id: 'n5-03-x-2', type: 'cloze', grammarId: 'n5-03-g-arimasu-imasu', sentence: 'かばんの中にさいふが＿＿。', answers: ['あります'], zh: '包包裡有錢包。', explanation: '錢包是東西，用「あります」。' },
+    { id: 'n5-03-x-3', type: 'choice', grammarId: 'n5-03-g-arimasu-imasu', prompt: '「床上有狗」的正確說法是？', options: ['ベッドの上に犬があります。', 'ベッドの上に犬がいます。', 'ベッドの上を犬がいます。', 'ベッドに上の犬がいます。'], answer: 1 },
+    { id: 'n5-03-x-4', type: 'reorder', grammarId: 'n5-03-g-arimasu-imasu', tokens: ['いす', 'の', '下', 'に', 'かばん', 'が', 'あります'], zh: '椅子下面有包包。', explanation: '介紹某處有什麼時，基本語序是「地點に＋東西が＋あります」。' },
+    { id: 'n5-03-x-5', type: 'translate', grammarId: 'n5-03-g-arimasu-imasu', zh: '房間裡有狗。', answers: ['部屋に犬がいます', 'へやにいぬがいます'] },
+    { id: 'n5-03-x-6', type: 'choice', grammarId: 'n5-03-g-arimasu-imasu', prompt: '想問「包包裡有什麼？」：かばんの中に何が＿＿。', options: ['いますか', 'ありますか', 'ですか'], answer: 1, explanation: '問的是東西，用「ありますか」。' },
+    { id: 'n5-03-x-7', type: 'cloze', grammarId: 'n5-03-g-ichi', sentence: '猫は机の＿＿にいます。', answers: ['下', 'した'], zh: '貓在書桌下面。' },
+    { id: 'n5-03-x-8', type: 'cloze', grammarId: 'n5-03-g-ichi', sentence: 'ペンはかばんの＿＿にあります。', answers: ['中', 'なか'], zh: '筆在包包裡面。' },
+    { id: 'n5-03-x-9', type: 'choice', grammarId: 'n5-03-g-ichi', prompt: '「田中先生在我後面」的正確說法是？', options: ['田中さんは私の後ろにいます。', '田中さんは後ろの私にいます。', '田中さんは私に後ろがいます。', '私は田中さんの後ろにいます。'], answer: 0 },
+    { id: 'n5-03-x-10', type: 'reorder', grammarId: 'n5-03-g-ichi', tokens: ['犬', 'は', 'ベッド', 'の', 'となり', 'に', 'います'], zh: '狗在床的旁邊。' },
+    { id: 'n5-03-x-11', type: 'translate', grammarId: 'n5-03-g-ichi', zh: '書在書桌上。', answers: ['本は机の上にあります', 'ほんはつくえのうえにあります'] },
+    { id: 'n5-03-x-12', type: 'choice', grammarId: 'n5-03-g-ichi', prompt: '哪一句的意思是「書在書桌上」？', options: ['机の上に本があります。', '本は机の上にあります。', '本の上に机があります。'], answer: 1, explanation: '「本は〜にあります」以「書」為主題，說明書在哪裡；「机の上に本があります」是介紹桌上有什麼。' },
+    { id: 'n5-03-x-13', type: 'cloze', grammarId: 'n5-03-g-ichi', sentence: '私の＿＿に林さんがいます。', answers: ['となり', '隣'], zh: '我旁邊（鄰座）是林小姐。' },
+  ],
+};
+
+export default unit;

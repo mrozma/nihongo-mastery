@@ -1,0 +1,71 @@
+import type { Unit } from '../schema';
+
+const unit: Unit = {
+  id: 'n5-04',
+  level: 'N5',
+  index: 4,
+  title: '日常動作：動詞ます形；を・で・に・へ',
+  summary: '能用動詞「ます／ません」說日常動作，並用「を・で・に・へ」說明做什麼、在哪裡做、去哪裡。',
+  vocab: [
+    { id: 'n5-04-v-taberu', word: '食べる', reading: 'たべる', meaning: '吃', pos: '動詞(一段)', example: { ja: '私はパンを食べます。', kana: 'わたしはパンをたべます。', zh: '我吃麵包。' } },
+    { id: 'n5-04-v-nomu', word: '飲む', reading: 'のむ', meaning: '喝', pos: '動詞(五段)', example: { ja: 'コーヒーを飲みますか。', kana: 'コーヒーをのみますか。', zh: '你要喝咖啡嗎？' } },
+    { id: 'n5-04-v-iku', word: '行く', reading: 'いく', meaning: '去', pos: '動詞(五段)', example: { ja: '学校へ行きます。', kana: 'がっこうへいきます。', zh: '去學校。' } },
+    { id: 'n5-04-v-kuru', word: '来る', reading: 'くる', meaning: '來', pos: '動詞(不規則)', example: { ja: '田中さんは台湾へ来ます。', kana: 'たなかさんはたいわんへきます。', zh: '田中先生要來台灣。' }, note: 'ます形是「来ます」，讀作「きます」，不是「くます」。' },
+    { id: 'n5-04-v-kaeru', word: '帰る', reading: 'かえる', meaning: '回去、回家', pos: '動詞(五段)', example: { ja: '家へ帰ります。', kana: 'いえへかえります。', zh: '回家。' }, note: '雖然以「る」結尾，卻是五段動詞：帰ります（不是「帰ます」）。' },
+    { id: 'n5-04-v-miru', word: '見る', reading: 'みる', meaning: '看', pos: '動詞(一段)', example: { ja: 'テレビを見ます。', kana: 'テレビをみます。', zh: '看電視。' } },
+    { id: 'n5-04-v-kau', word: '買う', reading: 'かう', meaning: '買', pos: '動詞(五段)', example: { ja: 'スーパーで水を買います。', kana: 'スーパーでみずをかいます。', zh: '在超市買水。' } },
+    { id: 'n5-04-v-gakkou', word: '学校', reading: 'がっこう', meaning: '學校', pos: '名詞', example: { ja: '学校で日本語を勉強します。', kana: 'がっこうでにほんごをべんきょうします。', zh: '在學校學日文。' } },
+    { id: 'n5-04-v-eki', word: '駅', reading: 'えき', meaning: '車站', pos: '名詞', example: { ja: '駅でパンを買います。', kana: 'えきでパンをかいます。', zh: '在車站買麵包。' } },
+    { id: 'n5-04-v-mizu', word: '水', reading: 'みず', meaning: '水（冷水）', pos: '名詞', example: { ja: '水を飲みます。', kana: 'みずをのみます。', zh: '喝水。' }, note: '日文「水」通常指冷水；熱水是「お湯（おゆ）」。' },
+    { id: 'n5-04-v-pan', word: 'パン', reading: 'パン', meaning: '麵包', pos: '名詞', example: { ja: 'パンを買いますか。', kana: 'パンをかいますか。', zh: '要買麵包嗎？' } },
+    { id: 'n5-04-v-eiga', word: '映画', reading: 'えいが', meaning: '電影', pos: '名詞', example: { ja: '映画を見ます。', kana: 'えいがをみます。', zh: '看電影。' } },
+  ],
+  grammar: [
+    {
+      id: 'n5-04-g-masu',
+      pattern: '動詞ます形（〜ます／〜ません）',
+      meaning: '禮貌體的現在・未來肯定／否定',
+      formation: '一段：食べる→食べます；五段：u 段→i 段＋ます（飲む→飲みます、行く→行きます）；不規則：来る→来ます、する→します；否定：〜ます→〜ません',
+      explanation: '「ます」是動詞的禮貌形，可以表示習慣（每天做）或未來（等一下要做）。否定把「ます」換成「ません」，疑問加「か」。一段動詞去掉「る」加「ます」；五段動詞把詞尾的 u 段音改成 i 段音再加「ます」；「来る」「する」是不規則動詞，要直接背。',
+      examples: [
+        { ja: '私は毎日水を飲みます。', kana: 'わたしはまいにちみずをのみます。', zh: '我每天喝水。' },
+        { ja: 'テレビを見ません。', kana: 'テレビをみません。', zh: '我不看電視。' },
+        { ja: '何を食べますか。', kana: 'なにをたべますか。', zh: '你要吃什麼？' },
+        { ja: '田中さんは学校へ来ません。', kana: 'たなかさんはがっこうへきません。', zh: '田中先生不來學校。' },
+      ],
+      pitfalls: '中文動詞沒有時態變化，日文「ます」本身就包含現在與未來：「行きます」可以是「要去」。「帰る」「入る」雖以る結尾卻是五段動詞：帰ります，不是「帰ます」。',
+    },
+    {
+      id: 'n5-04-g-particles',
+      pattern: '〜を／〜で／〜に・〜へ',
+      meaning: 'を＝動作的對象；で＝動作的地點；に・へ＝移動的目的地',
+      formation: '名詞＋を＋動詞；場所＋で＋動詞；場所＋に／へ＋行く・来る・帰る',
+      explanation: '「を」標示動作的對象（吃什麼、看什麼），讀作「お」。「で」表示動作在哪裡發生（在哪裡做）。「へ」和「に」接在「行く・来る・帰る」等移動動詞前面表示目的地；當助詞的「へ」讀作「え」，強調方向，「に」強調到達點，大多可以互換。',
+      examples: [
+        { ja: 'パンを食べます。', kana: 'パンをたべます。', zh: '吃麵包。' },
+        { ja: '駅で水を買います。', kana: 'えきでみずをかいます。', zh: '在車站買水。' },
+        { ja: '学校へ行きます。', kana: 'がっこうへいきます。', zh: '去學校。' },
+        { ja: '林さんは家に帰ります。', kana: 'りんさんはいえにかえります。', zh: '林小姐回家。' },
+      ],
+      pitfalls: '中文「在學校吃」的「在」容易讓人用「に」：做動作的地點要用「で」（学校で食べます）；「に」是存在的地點（学校にいます）或目的地。',
+    },
+  ],
+  exercises: [
+    { id: 'n5-04-x-1', type: 'cloze', grammarId: 'n5-04-g-masu', sentence: '私は毎日水を＿＿。（飲む）', answers: ['飲みます', 'のみます'], zh: '我每天喝水。' },
+    { id: 'n5-04-x-2', type: 'cloze', grammarId: 'n5-04-g-masu', sentence: '田中さんは学校へ＿＿。（行く・否定）', answers: ['行きません', 'いきません'], zh: '田中先生不去學校。' },
+    { id: 'n5-04-x-3', type: 'choice', grammarId: 'n5-04-g-masu', prompt: '「帰る」的ます形是？', options: ['帰ます', '帰ります', '帰えます', '帰きます'], answer: 1, explanation: '「帰る」是五段動詞，る→り＋ます。' },
+    { id: 'n5-04-x-4', type: 'choice', grammarId: 'n5-04-g-masu', prompt: '「来る」的ます形怎麼唸？', options: ['くます', 'きます', 'くります', 'これます'], answer: 1, explanation: '「来る」是不規則動詞，ます形是「来ます（きます）」。' },
+    { id: 'n5-04-x-5', type: 'translate', grammarId: 'n5-04-g-masu', zh: '我不看電視。', answers: ['テレビを見ません', 'テレビをみません', '私はテレビを見ません', 'わたしはテレビをみません'] },
+    { id: 'n5-04-x-6', type: 'reorder', grammarId: 'n5-04-g-masu', tokens: ['何', 'を', '食べます', 'か'], zh: '你要吃什麼？' },
+    { id: 'n5-04-x-7', type: 'cloze', grammarId: 'n5-04-g-particles', sentence: '駅＿＿パンを買います。', answers: ['で'], zh: '在車站買麵包。', explanation: '「買」這個動作發生的地點，用「で」。' },
+    { id: 'n5-04-x-8', type: 'cloze', grammarId: 'n5-04-g-particles', sentence: '映画＿＿見ます。', answers: ['を'], zh: '看電影。' },
+    { id: 'n5-04-x-9', type: 'cloze', grammarId: 'n5-04-g-particles', sentence: '田中さんは家＿＿帰ります。', answers: ['へ', 'に'], zh: '田中先生回家。', explanation: '移動的目的地用「へ」或「に」都可以。' },
+    { id: 'n5-04-x-10', type: 'choice', grammarId: 'n5-04-g-particles', prompt: '「在學校吃麵包」的正確說法是？', options: ['学校にパンを食べます。', '学校でパンを食べます。', '学校をパンで食べます。', '学校へパンを食べます。'], answer: 1 },
+    { id: 'n5-04-x-11', type: 'reorder', grammarId: 'n5-04-g-particles', tokens: ['私', 'は', '学校', 'へ', '行きます'], zh: '我去學校。' },
+    { id: 'n5-04-x-12', type: 'translate', grammarId: 'n5-04-g-particles', zh: '在車站買水。', answers: ['駅で水を買います', 'えきでみずをかいます', '水を駅で買います', 'みずをえきでかいます'] },
+    { id: 'n5-04-x-13', type: 'translate', grammarId: 'n5-04-g-particles', zh: '林先生要來日本。', answers: ['林さんは日本へ来ます', 'りんさんはにほんへきます', '林さんは日本に来ます', 'りんさんはにほんにきます'] },
+    { id: 'n5-04-x-14', type: 'choice', grammarId: 'n5-04-g-particles', prompt: '「学校へ行きます」中的「へ」怎麼唸？', options: ['he', 'e', 'ha'], answer: 1, explanation: '「へ」當助詞時唸「え」，就像「は」當助詞唸「わ」。' },
+  ],
+};
+
+export default unit;

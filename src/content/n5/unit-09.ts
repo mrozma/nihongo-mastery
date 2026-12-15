@@ -1,0 +1,70 @@
+import type { Unit } from '../schema';
+
+const unit: Unit = {
+  id: 'n5-09',
+  level: 'N5',
+  index: 9,
+  title: '正在做／穿著：〜ています',
+  summary: '能用「〜ています」說明家人正在做什麼、住在哪裡、是否已婚，以及身上穿著什麼衣服。',
+  vocab: [
+    { id: 'n5-09-v-kazoku', word: '家族', reading: 'かぞく', meaning: '家人、家族', pos: '名詞', example: { ja: '家族は四人です。', kana: 'かぞくはよにんです。', zh: '我家有四個人。' } },
+    { id: 'n5-09-v-haha', word: '母', reading: 'はは', meaning: '家母（向別人提到自己的媽媽）', pos: '名詞', example: { ja: '母は台北に住んでいます。', kana: 'はははタイペイにすんでいます。', zh: '我媽媽住在台北。' }, note: '稱呼別人的媽媽或當面叫自己媽媽要用「お母さん（おかあさん）」。' },
+    { id: 'n5-09-v-ane', word: '姉', reading: 'あね', meaning: '姊姊（自己的）', pos: '名詞', example: { ja: '姉は今、テレビを見ています。', kana: 'あねはいま、テレビをみています。', zh: '我姊姊現在正在看電視。' }, note: '別人的姊姊說「お姉さん（おねえさん）」。' },
+    { id: 'n5-09-v-otouto', word: '弟', reading: 'おとうと', meaning: '弟弟', pos: '名詞', example: { ja: '弟は部屋で寝ています。', kana: 'おとうとはへやでねています。', zh: '弟弟正在房間裡睡覺。' } },
+    { id: 'n5-09-v-imouto', word: '妹', reading: 'いもうと', meaning: '妹妹', pos: '名詞', example: { ja: '妹は赤いスカートをはいています。', kana: 'いもうとはあかいスカートをはいています。', zh: '妹妹穿著紅色的裙子。' } },
+    { id: 'n5-09-v-kiru', word: '着る', reading: 'きる', meaning: '穿（上衣、洋裝等上半身或全身的衣物）', pos: '動詞(一段)', example: { ja: '今日は新しいシャツを着ています。', kana: 'きょうはあたらしいシャツをきています。', zh: '今天穿著新襯衫。' }, note: '褲子、裙子、鞋子要用「はく」，不能用「着る」。' },
+    { id: 'n5-09-v-haku', word: 'はく', reading: 'はく', meaning: '穿（褲子、裙子、鞋襪等下半身的衣物）', pos: '動詞(五段)', example: { ja: '弟は黒いズボンをはいています。', kana: 'おとうとはくろいズボンをはいています。', zh: '弟弟穿著黑色的褲子。' } },
+    { id: 'n5-09-v-shatsu', word: 'シャツ', reading: 'シャツ', meaning: '襯衫', pos: '名詞', example: { ja: '父は白いシャツを着ています。', kana: 'ちちはしろいシャツをきています。', zh: '爸爸穿著白襯衫。' } },
+    { id: 'n5-09-v-sukaato', word: 'スカート', reading: 'スカート', meaning: '裙子', pos: '名詞', example: { ja: 'このスカートは安いです。', kana: 'このスカートはやすいです。', zh: '這件裙子很便宜。' } },
+    { id: 'n5-09-v-zubon', word: 'ズボン', reading: 'ズボン', meaning: '褲子', pos: '名詞', example: { ja: '青いズボンをはいてください。', kana: 'あおいズボンをはいてください。', zh: '請穿藍色的褲子。' } },
+    { id: 'n5-09-v-kekkonsuru', word: '結婚する', reading: 'けっこんする', meaning: '結婚', pos: '動詞(不規則)', example: { ja: '姉は結婚しています。', kana: 'あねはけっこんしています。', zh: '我姊姊已經結婚了。' }, note: '表示「已婚」的狀態要用「結婚しています」。' },
+    { id: 'n5-09-v-sumu', word: '住む', reading: 'すむ', meaning: '居住', pos: '動詞(五段)', example: { ja: '私は高雄に住んでいます。', kana: 'わたしはたかおにすんでいます。', zh: '我住在高雄。' }, note: '居住的地點用「に」，不用「で」；平常說話幾乎都用「住んでいます」。' },
+  ],
+  grammar: [
+    {
+      id: 'n5-09-g-te-iru-progress',
+      pattern: '〜ています（進行）',
+      meaning: '正在……',
+      formation: '動詞て形＋います（否定：〜ていません）',
+      explanation: '「て形＋います」表示動作正在進行，相當於中文的「正在……」。常和「今（いま）」一起用。問別人在做什麼時說「何をしていますか」。',
+      examples: [
+        { ja: '今、雨が降っています。', kana: 'いま、あめがふっています。', zh: '現在正在下雨。' },
+        { ja: '弟は部屋で音楽を聞いています。', kana: 'おとうとはへやでおんがくをきいています。', zh: '弟弟正在房間裡聽音樂。' },
+        { ja: '母は今、ご飯を食べています。', kana: 'はははいま、ごはんをたべています。', zh: '媽媽現在正在吃飯。' },
+        { ja: '何をしていますか。', kana: 'なにをしていますか。', zh: '你在做什麼？' },
+      ],
+      pitfalls: '一定要先變成て形：×食べるいます、×食べますいます。中文的「在」不要翻成「で」或「にいます」。五段動詞的て形要注意音便：読む→読んで、聞く→聞いて。',
+    },
+    {
+      id: 'n5-09-g-te-iru-state',
+      pattern: '〜ています（狀態・穿戴）',
+      meaning: '（動作完成後）維持某狀態；穿著／戴著',
+      formation: '動詞て形＋います（結婚する、住む、着る、はく 等）',
+      explanation: '有些動詞的「ています」不是「正在做」，而是動作完成後的結果一直持續。例如「結婚しています」是已婚、「住んでいます」是住在某地、「シャツを着ています」是身上穿著襯衫。描述人的穿著打扮時一定用這個形式。',
+      examples: [
+        { ja: '姉は結婚しています。', kana: 'あねはけっこんしています。', zh: '我姊姊已婚。' },
+        { ja: '林さんは東京に住んでいます。', kana: 'りんさんはとうきょうにすんでいます。', zh: '林先生住在東京。' },
+        { ja: '妹は白いシャツを着ています。', kana: 'いもうとはしろいシャツをきています。', zh: '妹妹穿著白襯衫。' },
+        { ja: '父は黒いズボンをはいています。', kana: 'ちちはくろいズボンをはいています。', zh: '爸爸穿著黑色褲子。' },
+      ],
+      pitfalls: '中文都說「穿」，日文要分：上半身／全身用「着る」，褲子、裙子、鞋子用「はく」。「我住在台北」不能說「台北に住みます」，要說「台北に住んでいます」，地點用「に」不用「で」。',
+    },
+  ],
+  exercises: [
+    { id: 'n5-09-x-1', type: 'cloze', grammarId: 'n5-09-g-te-iru-progress', sentence: '妹は今、テレビを見て＿＿。', answers: ['います'], zh: '妹妹現在正在看電視。' },
+    { id: 'n5-09-x-2', type: 'cloze', grammarId: 'n5-09-g-te-iru-progress', sentence: '弟は部屋で本を読ん＿＿います。', answers: ['で'], zh: '弟弟正在房間裡看書。', explanation: '「読む」是五段動詞，て形音便為「読んで」。' },
+    { id: 'n5-09-x-3', type: 'reorder', grammarId: 'n5-09-g-te-iru-progress', tokens: ['弟', 'は', 'テレビ', 'を', '見ています'], zh: '弟弟正在看電視。' },
+    { id: 'n5-09-x-4', type: 'translate', grammarId: 'n5-09-g-te-iru-progress', zh: '我現在正在吃飯。', answers: ['今、ご飯を食べています', '今ご飯を食べています', 'いま、ごはんをたべています', 'いまごはんをたべています', '私は今ご飯を食べています', 'わたしはいまごはんをたべています'] },
+    { id: 'n5-09-x-5', type: 'choice', grammarId: 'n5-09-g-te-iru-progress', prompt: '「何をしていますか。」的意思是？', options: ['你在做什麼？', '你做了什麼？', '你明天要做什麼？'], answer: 0 },
+    { id: 'n5-09-x-6', type: 'cloze', grammarId: 'n5-09-g-te-iru-progress', sentence: '「今、何をしていますか。」「本を＿＿います。」', answers: ['よんで', '読んで'], zh: '「你現在在做什麼？」「我在看書。」', hint: '読む' },
+    { id: 'n5-09-x-7', type: 'cloze', grammarId: 'n5-09-g-te-iru-state', sentence: '姉は結婚して＿＿。', answers: ['います'], zh: '我姊姊已婚。' },
+    { id: 'n5-09-x-8', type: 'cloze', grammarId: 'n5-09-g-te-iru-state', sentence: '私は台北＿＿住んでいます。', answers: ['に'], zh: '我住在台北。', explanation: '「住む」的地點用「に」，不是「で」。' },
+    { id: 'n5-09-x-9', type: 'choice', grammarId: 'n5-09-g-te-iru-state', prompt: '「穿裙子」的正確說法是？', options: ['スカートを着ます', 'スカートをはきます', 'スカートをかぶります'], answer: 1, explanation: '裙子、褲子、鞋子是下半身的衣物，用「はく」。「着る」用於上衣，「かぶる」用於帽子。' },
+    { id: 'n5-09-x-10', type: 'reorder', grammarId: 'n5-09-g-te-iru-state', tokens: ['父', 'は', '白い', 'シャツ', 'を', '着ています'], zh: '爸爸穿著白襯衫。' },
+    { id: 'n5-09-x-11', type: 'translate', grammarId: 'n5-09-g-te-iru-state', zh: '我姊姊住在大阪。', answers: ['姉は大阪に住んでいます', 'あねはおおさかにすんでいます'] },
+    { id: 'n5-09-x-12', type: 'translate', grammarId: 'n5-09-g-te-iru-state', zh: '林先生已婚。', answers: ['林さんは結婚しています', 'りんさんはけっこんしています'] },
+    { id: 'n5-09-x-13', type: 'choice', grammarId: 'n5-09-g-te-iru-state', prompt: '「田中さんは結婚しています。」表示？', options: ['田中先生正在舉行婚禮', '田中先生已婚', '田中先生想結婚'], answer: 1, explanation: '「結婚しています」表示結婚後持續的狀態，也就是「已婚」，不是「正在結婚」。' },
+  ],
+};
+
+export default unit;

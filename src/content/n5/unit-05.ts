@@ -1,0 +1,70 @@
+import type { Unit } from '../schema';
+
+const unit: Unit = {
+  id: 'n5-05',
+  level: 'N5',
+  index: 5,
+  title: '昨天做了什麼：〜ました；時間＋に',
+  summary: '能用「ました／ませんでした」說過去做了或沒做的事，並用「時間＋に」說明動作發生的時間點。',
+  vocab: [
+    { id: 'n5-05-v-kyou', word: '今日', reading: 'きょう', meaning: '今天', pos: '名詞', example: { ja: '今日は日曜日です。', kana: 'きょうはにちようびです。', zh: '今天是星期天。' } },
+    { id: 'n5-05-v-kinou', word: '昨日', reading: 'きのう', meaning: '昨天', pos: '名詞', example: { ja: '昨日、映画を見ました。', kana: 'きのう、えいがをみました。', zh: '昨天看了電影。' } },
+    { id: 'n5-05-v-ashita', word: '明日', reading: 'あした', meaning: '明天', pos: '名詞', example: { ja: '明日、学校へ行きます。', kana: 'あした、がっこうへいきます。', zh: '明天要去學校。' } },
+    { id: 'n5-05-v-mainichi', word: '毎日', reading: 'まいにち', meaning: '每天', pos: '名詞', example: { ja: '毎日、日本語を勉強します。', kana: 'まいにち、にほんごをべんきょうします。', zh: '每天唸日文。' } },
+    { id: 'n5-05-v-asa', word: '朝', reading: 'あさ', meaning: '早上', pos: '名詞', example: { ja: '朝、パンを食べました。', kana: 'あさ、パンをたべました。', zh: '早上吃了麵包。' } },
+    { id: 'n5-05-v-yoru', word: '夜', reading: 'よる', meaning: '晚上', pos: '名詞', example: { ja: '昨日の夜、テレビを見ませんでした。', kana: 'きのうのよる、テレビをみませんでした。', zh: '昨天晚上沒看電視。' } },
+    { id: 'n5-05-v-nichiyoubi', word: '日曜日', reading: 'にちようび', meaning: '星期日', pos: '名詞', example: { ja: '日曜日に映画を見ました。', kana: 'にちようびにえいがをみました。', zh: '星期天看了電影。' }, note: '星期一～六：月・火・水・木・金・土曜日。' },
+    { id: 'n5-05-v-senshuu', word: '先週', reading: 'せんしゅう', meaning: '上星期', pos: '名詞', example: { ja: '先週、日本へ行きました。', kana: 'せんしゅう、にほんへいきました。', zh: '上星期去了日本。' }, note: '這星期：今週（こんしゅう）；下星期：来週（らいしゅう）。' },
+    { id: 'n5-05-v-okiru', word: '起きる', reading: 'おきる', meaning: '起床', pos: '動詞(一段)', example: { ja: '毎朝六時に起きます。', kana: 'まいあさろくじにおきます。', zh: '每天早上六點起床。' } },
+    { id: 'n5-05-v-neru', word: '寝る', reading: 'ねる', meaning: '睡覺', pos: '動詞(一段)', example: { ja: '昨日は十一時に寝ました。', kana: 'きのうはじゅういちじにねました。', zh: '昨天十一點睡。' } },
+    { id: 'n5-05-v-hataraku', word: '働く', reading: 'はたらく', meaning: '工作', pos: '動詞(五段)', example: { ja: '兄は銀行で働きます。', kana: 'あにはぎんこうではたらきます。', zh: '我哥哥在銀行工作。' } },
+    { id: 'n5-05-v-benkyou', word: '勉強する', reading: 'べんきょうする', meaning: '唸書、學習', pos: '動詞(不規則)', example: { ja: '昨日、日本語を勉強しませんでした。', kana: 'きのう、にほんごをべんきょうしませんでした。', zh: '昨天沒有唸日文。' }, note: '日文「勉強」是「學習」，不是中文「勉強」（不情願）的意思。' },
+  ],
+  grammar: [
+    {
+      id: 'n5-05-g-mashita',
+      pattern: '〜ました／〜ませんでした',
+      meaning: '（禮貌體）做了～／沒有做～',
+      formation: '〜ます→〜ました；〜ません→〜ませんでした',
+      explanation: '把「ます」換成「ました」就是過去肯定，把「ません」換成「ませんでした」就是過去否定。日文用動詞詞尾表示時態，不像中文靠「了」「過」或時間詞。問「做了嗎？」說「〜ましたか」。',
+      examples: [
+        { ja: '昨日、映画を見ました。', kana: 'きのう、えいがをみました。', zh: '昨天看了電影。' },
+        { ja: '今朝、パンを食べませんでした。', kana: 'けさ、パンをたべませんでした。', zh: '今天早上沒吃麵包。' },
+        { ja: '先週、日本へ行きましたか。', kana: 'せんしゅう、にほんへいきましたか。', zh: '上星期去了日本嗎？' },
+        { ja: 'はい、行きました。', kana: 'はい、いきました。', zh: '是的，去了。' },
+      ],
+      pitfalls: '中文說「昨天去學校」可以不加「了」，但日文只要是過去的事，動詞一定要用「ました」：「昨日学校へ行きます」是錯的。過去否定是「ませんでした」，不要說成「ませんだった」。',
+    },
+    {
+      id: 'n5-05-g-ni-time',
+      pattern: '時間＋に',
+      meaning: '在（某個時間點）',
+      formation: '具體時間（〜時、〜曜日、〜月〜日）＋に＋動詞',
+      explanation: '具體的時刻、星期、日期後面要加「に」，表示動作發生的時間點：「六時に起きます」。但「今日、昨日、明日、毎日、先週」這類以「現在」為基準的相對時間詞後面不加「に」。「朝、夜」通常也不加。',
+      examples: [
+        { ja: '六時に起きます。', kana: 'ろくじにおきます。', zh: '六點起床。' },
+        { ja: '日曜日に映画を見ました。', kana: 'にちようびにえいがをみました。', zh: '星期天看了電影。' },
+        { ja: '十一時に寝ました。', kana: 'じゅういちじにねました。', zh: '十一點睡了。' },
+        { ja: '昨日、学校へ行きました。', kana: 'きのう、がっこうへいきました。', zh: '昨天去了學校。（昨日後面不加に）' },
+      ],
+      pitfalls: '中文「在七點起床」的「在」容易讓人在所有時間詞後面加「に」：「昨日に」「毎日に」「明日に」都是錯的。',
+    },
+  ],
+  exercises: [
+    { id: 'n5-05-x-1', type: 'cloze', grammarId: 'n5-05-g-mashita', sentence: '昨日、映画を＿＿。（見る）', answers: ['見ました', 'みました'], zh: '昨天看了電影。' },
+    { id: 'n5-05-x-2', type: 'cloze', grammarId: 'n5-05-g-mashita', sentence: '今朝、パンを＿＿。（食べる・否定）', answers: ['食べませんでした', 'たべませんでした'], zh: '今天早上沒吃麵包。' },
+    { id: 'n5-05-x-3', type: 'choice', grammarId: 'n5-05-g-mashita', prompt: '「先週、日本へ行きましたか。」否定的回答是？', options: ['いいえ、行きません。', 'いいえ、行きませんでした。', 'いいえ、行きました。', 'いいえ、行くませんでした。'], answer: 1, explanation: '問的是過去的事，否定回答也要用過去式「ませんでした」。' },
+    { id: 'n5-05-x-4', type: 'translate', grammarId: 'n5-05-g-mashita', zh: '昨天唸了日文。', answers: ['昨日日本語を勉強しました', 'きのうにほんごをべんきょうしました', '昨日、日本語を勉強しました', 'きのう、にほんごをべんきょうしました'] },
+    { id: 'n5-05-x-5', type: 'reorder', grammarId: 'n5-05-g-mashita', tokens: ['日本語', 'を', '勉強しません', 'でした'], zh: '（當時）沒有唸日文。' },
+    { id: 'n5-05-x-6', type: 'choice', grammarId: 'n5-05-g-mashita', prompt: '「我昨天沒有工作」的正確說法是？', options: ['昨日、働きません。', '昨日、働きませんでした。', '昨日、働きましたでした。', '昨日、働くでした。'], answer: 1 },
+    { id: 'n5-05-x-7', type: 'cloze', grammarId: 'n5-05-g-ni-time', sentence: '毎朝六時＿＿起きます。', answers: ['に'], zh: '每天早上六點起床。' },
+    { id: 'n5-05-x-8', type: 'cloze', grammarId: 'n5-05-g-ni-time', sentence: '日曜日＿＿映画を見ました。', answers: ['に'], zh: '星期天看了電影。' },
+    { id: 'n5-05-x-9', type: 'choice', grammarId: 'n5-05-g-ni-time', prompt: '下面哪一句是錯的？', options: ['七時に起きました。', '昨日に学校へ行きました。', '日曜日に働きました。', '明日、駅へ行きます。'], answer: 1, explanation: '「昨日」是相對時間詞，後面不加「に」。' },
+    { id: 'n5-05-x-10', type: 'reorder', grammarId: 'n5-05-g-ni-time', tokens: ['昨日', 'は', '十一時', 'に', '寝ました'], zh: '昨天十一點睡。' },
+    { id: 'n5-05-x-11', type: 'translate', grammarId: 'n5-05-g-ni-time', zh: '我星期天工作。', answers: ['日曜日に働きます', 'にちようびにはたらきます', '私は日曜日に働きます', 'わたしはにちようびにはたらきます'] },
+    { id: 'n5-05-x-12', type: 'translate', grammarId: 'n5-05-g-ni-time', zh: '明天不去學校。', answers: ['明日学校へ行きません', 'あしたがっこうへいきません', '明日学校に行きません', 'あしたがっこうにいきません', '明日、学校へ行きません', 'あした、がっこうへいきません'], explanation: '「明日」後面不加「に」。' },
+    { id: 'n5-05-x-13', type: 'choice', grammarId: 'n5-05-g-ni-time', prompt: '「毎日（　）日本語を勉強します。」括號中應該填？', options: ['に', 'を', '（什麼都不填）'], answer: 2, explanation: '「毎日」是相對時間詞，不加「に」。' },
+  ],
+};
+
+export default unit;
