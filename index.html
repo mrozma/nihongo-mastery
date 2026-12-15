@@ -5,6 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🈁</text></svg>" />
     <title>日語精熟</title>
+    <script>
+      // GitHub Pages serves this repo from the root, but the built app lives
+      // in docs/. Redirect only on github.io so local `vite dev` is unaffected.
+      // If Pages is later switched to serve /docs, this file is not served
+      // at the site root and the redirect simply never runs.
+      if (location.hostname.endsWith('.github.io') && !location.pathname.includes('/docs/')) {
+        location.replace(new URL('./docs/', location.href).href);
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
