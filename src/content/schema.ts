@@ -24,6 +24,8 @@ export const VocabSchema = z.object({
   accept: z.array(z.string()).optional(),
   /** 易混淆提醒（繁中） */
   note: z.string().optional(),
+  /** 語音念法覆寫：若語音引擎把這個字念錯，填入讓它念對的寫法 */
+  tts: z.string().optional(),
 });
 
 export const GrammarSchema = z.object({

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { Grammar, Unit, Vocab } from '../content/schema';
-import { speak } from '../tts';
+import { speak, wordSpeech } from '../tts';
 
 type Page = { kind: 'vocab'; v: Vocab } | { kind: 'grammar'; g: Grammar };
 
@@ -11,7 +11,7 @@ export function LessonIntro({ unit, onDone }: { unit: Unit; onDone: () => void }
   const page = pages[i];
 
   useEffect(() => {
-    if (page.kind === 'vocab') speak(page.v.reading);
+    if (page.kind === 'vocab') speak(wordSpeech(page.v));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [i]);
 
@@ -36,7 +36,7 @@ export function LessonIntro({ unit, onDone }: { unit: Unit; onDone: () => void }
           <div className="pos muted">{page.v.pos}</div>
           <div className="big" lang="ja">
             {page.v.word}
-            <button className="btn icon" onClick={() => speak(page.v.reading)}>
+            <button className="btn icon" onClick={() => speak(wordSpeech(page.v))}>
               🔊
             </button>
           </div>
@@ -44,7 +44,7 @@ export function LessonIntro({ unit, onDone }: { unit: Unit; onDone: () => void }
           <div className="meaning">{page.v.meaning}</div>
           <div className="example">
             <span lang="ja">{page.v.example.ja}</span>
-            <button className="btn icon" onClick={() => speak(page.v.example.kana ?? page.v.example.ja)}>
+            <button className="btn icon" onClick={() => speak(page.v.example.ja)}>
               🔊
             </button>
             {page.v.example.kana && page.v.example.kana !== page.v.example.ja && (
@@ -71,7 +71,7 @@ export function LessonIntro({ unit, onDone }: { unit: Unit; onDone: () => void }
             {page.g.examples.map((e, k) => (
               <li key={k}>
                 <span lang="ja">{e.ja}</span>
-                <button className="btn icon" onClick={() => speak(e.kana ?? e.ja)}>
+                <button className="btn icon" onClick={() => speak(e.ja)}>
                   🔊
                 </button>
                 <div className="muted">{e.zh}</div>

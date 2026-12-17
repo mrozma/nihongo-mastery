@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import type { Exercise } from '../content/schema';
 import { grade, vocabAnswers } from '../engine/grading';
 import type { Question } from '../engine/questions';
-import { speak } from '../tts';
+import { speak, wordSpeech } from '../tts';
 import { KanaInput } from './KanaInput';
 import { Reorder } from './exercises/Reorder';
 
@@ -63,7 +63,7 @@ export function QuestionView({ q, onDone, allowOverride = true }: Props) {
   useEffect(() => {
     setFb(null);
     if (q.kind === 'listen' || q.kind === 'dictation') {
-      const t = setTimeout(() => speak(q.vocab.reading), 250);
+      const t = setTimeout(() => speak(wordSpeech(q.vocab)), 250);
       return () => clearTimeout(t);
     }
   }, [q]);
@@ -92,7 +92,7 @@ export function QuestionView({ q, onDone, allowOverride = true }: Props) {
     if (fb || !options) return;
     const correct = i === answerIndex;
     setFb({ correct, given: options[i], typed: false });
-    if (q.kind === 'recog' || q.kind === 'listen') speak(q.vocab.reading);
+    if (q.kind === 'recog' || q.kind === 'listen') speak(wordSpeech(q.vocab));
   };
 
   useEffect(() => {
@@ -109,7 +109,7 @@ export function QuestionView({ q, onDone, allowOverride = true }: Props) {
     if (fb) return;
     const r = grade(value, accepted);
     setFb({ correct: r.correct, given: value, note: r.note, typed: true });
-    if (q.kind === 'recall' || q.kind === 'dictation') speak(q.vocab.reading);
+    if (q.kind === 'recall' || q.kind === 'dictation') speak(wordSpeech(q.vocab));
   };
 
   const submitReorder = (tokens: string[], correctTokens: string[]) => {
@@ -179,7 +179,7 @@ function Prompt({ q }: { q: Question }) {
       return (
         <div className="prompt">
           <div className="big" lang="ja">
-            {q.vocab.word} <SpeakBtn text={q.vocab.reading} />
+            {q.vocab.word} <SpeakBtn text={wordSpeech(q.vocab)} />
           </div>
           {q.vocab.word !== q.vocab.reading && <div className="reading" lang="ja">{q.vocab.reading}</div>}
         </div>
@@ -188,7 +188,7 @@ function Prompt({ q }: { q: Question }) {
     case 'dictation':
       return (
         <div className="prompt">
-          <SpeakBtn text={q.vocab.reading} label="🔊 再聽一次" />
+          <SpeakBtn text={wordSpeech(q.vocab)} label="🔊 再聽一次" />
         </div>
       );
     case 'recall':
@@ -244,11 +244,11 @@ function Solution({ q }: { q: Question }) {
       <div className="solution">
         <div className="sol-main" lang="ja">
           {v.word}
-          {v.word !== v.reading && <span className="reading">【{v.reading}】</span>} <SpeakBtn text={v.reading} />
+          {v.word !== v.reading && <span className="reading">【{v.reading}】</span>} <SpeakBtn text={wordSpeech(v)} />
           <span className="zh"> {v.meaning}</span>
         </div>
         <div className="example">
-          <span lang="ja">{v.example.ja}</span> <SpeakBtn text={v.example.kana ?? v.example.ja} />
+          <span lang="ja">{v.example.ja}</span> <SpeakBtn text={v.example.ja} />
           <div className="muted">{v.example.zh}</div>
         </div>
         {v.note && <div className="note">{v.note}</div>}
